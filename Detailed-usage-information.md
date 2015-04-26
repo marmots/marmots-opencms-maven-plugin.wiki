@@ -1,6 +1,6 @@
 # Requirements
-. clone this repository and mvn install 
-. JLAN enabled opencms installation (works in any port, for Windows clients you can change default 1445 port)
+* clone this repository and mvn install 
+* JLAN enabled opencms installation (works in any port, for Windows clients you can change default 1445 port)
 
 # Then
 1. Create the module in opencms
