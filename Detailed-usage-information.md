@@ -1,3 +1,8 @@
+# Requirements
+. clone this repository and mvn install 
+. JLAN enabled opencms installation (works in any port, for Windows clients you can change default 1445 port)
+
+# Then
 1. Create the module in opencms
 ![Create the module in opencms](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image001.png)
 ![Module information](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image003.png)
@@ -180,3 +185,7 @@
 	</build>
 </project>
 ```
+
+# That's it:
+* when you save it will copy modified resources to opencms via JLAN url (smb://Admin:admin@localhost:1446/OPENCMS/)
+* when you run install phase it will create org.marmots.opencms.samplesite.zip
