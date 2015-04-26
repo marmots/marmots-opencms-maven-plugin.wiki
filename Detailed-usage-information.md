@@ -29,7 +29,7 @@
 6. Create /src/main/opencms folder and copy all content from previous module unzip destination folder. This will be the project layout:
 ![project layout](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image039.png)
 
-(NOTE: to view module configuration file - .config - in elcipse you can rename it to module-config.xml, the plugin will rename this file when publishing or generating module package)
+(NOTE: to view module configuration file - .config - in eclipse you can rename it to module-config.xml, the plugin will rename this file when publishing or generating module package)
 
 7.- Edit pom.xml
 
