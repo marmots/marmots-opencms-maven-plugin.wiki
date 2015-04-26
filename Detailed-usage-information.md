@@ -6,14 +6,14 @@
 ![Create a resource type](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image005.png)
 ![Resource type creation output](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image007.png)
 ![Create a resource type](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image009.png)
-![Resource type creation output](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image009.png)
+![Resource type creation output](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image011.png)
 
 3. Publish and Export newly created module
-![Export newly created module](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image011.png)
-![Module export output](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image013.png)
+![Export newly created module](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image013.png)
+![Module export output](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image015.png)
 
 4. Unzip exported module to a file system folder
-![Unzip exported module to a file system folder](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image015.png)
+![Unzip exported module to a file system folder](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image017.png)
 ![File system folder](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image021.png)
 
 5. Open eclipse and create a new maven project
