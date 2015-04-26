@@ -18,7 +18,7 @@
 
 5. Open eclipse and create a new maven project
 ![New maven project](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image023.png)
-![Simple project, skip archetype selection](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image023.png)
+![Simple project, skip archetype selection](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image025.png)
 ![Enter project information](https://github.com/marmots/marmots-opencms-maven-plugin/blob/master/wiki-img/image029.png)
 
 6. Create /src/main/opencms folder and copy all content from previous module unzip destination folder
